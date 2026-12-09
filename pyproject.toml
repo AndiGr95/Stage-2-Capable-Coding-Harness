@@ -1,0 +1,22 @@
+[project]
+name = "coding-harness"
+version = "0.2.0"
+description = "A small coding harness (Stage 2): navigation, bounded context, saved sessions"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.18.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["sample_repo", "acceptance"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]

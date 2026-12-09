@@ -1,0 +1,19 @@
+{
+  "model": {
+    "provider": "claude",
+    "name": "claude-opus-5-5",
+    "effort": "high"
+  },
+  "projects": {
+    "inventory": "sample_repo"
+  },
+  "sessions_dir": "sessions",
+  "limits": {
+    "max_actions": 30,
+    "max_denied": 5,
+    "max_fix_retries": 3,
+    "max_output_chars": 3000,
+    "max_context_chars": 16000,
+    "command_timeout_seconds": 60
+  }
+}
