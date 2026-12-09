@@ -222,7 +222,7 @@ Tests that run commands are skipped if `bwrap` is missing.
 - A model request cannot be interrupted while it runs. Cancel takes effect when the reply arrives,
   and that reply is then not executed.
 
-## Credits
+## Credits & AI Usage
 
 Written with AI help (Claude Code, Anthropic). No code was reused from existing coding harnesses.
 Uses pytest, ruff, bubblewrap, Ollama and the Anthropic Python SDK.
